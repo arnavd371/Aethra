@@ -697,3 +697,15 @@ p {
   hyphens: manual;
 }
 .event-box-desc { text-align: justify; }
+
+/* ── Team: the two co-founders side by side, equal columns ── */
+@media (min-width: 720px) {
+  .items.founders-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 48px;
+  }
+  .items.founders-row > li { grid-column: 1 / -1; }
+  .items.founders-row > li:nth-child(1) { grid-column: 1; grid-row: 1; }
+  .items.founders-row > li:nth-child(2) { grid-column: 2; grid-row: 1; }
+}
